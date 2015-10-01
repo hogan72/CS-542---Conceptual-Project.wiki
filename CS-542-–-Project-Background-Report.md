@@ -8,6 +8,7 @@ Again, I’ll be using the database to store National Football League statistics
 **2. The specific problem you intend to solve**
 
 The specific problem will be a side by side comparison of the two technologies – Oracle vs. DynamoDB.  I will use my own judgement on rating between the two and will include facts and data to support my arguments.
+
 **Specific areas of focus:**
 •	Query Performance
 •	Partitioning Methods
